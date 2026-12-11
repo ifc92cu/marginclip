@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: inkedge-style
+        name: Python lint
+        language: system
+        entry: ruff check
+        types: [python]
+      - id: inkedge-format
+        name: Python format
+        language: system
+        entry: black --check
+        types: [python]

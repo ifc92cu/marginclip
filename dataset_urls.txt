@@ -1,0 +1,5 @@
+https://api.gdc.cancer.gov/projects/TCGA-BRCA
+https://camelyon17.grand-challenge.org/Data/
+https://camelyon-dataset.s3.us-west-2.amazonaws.com/CAMELYON17/stages.csv
+https://www.cbioportal.org/api/studies/brca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&attributeId=SUBTYPE&pageSize=100000
+https://camelyon-dataset.s3.us-west-2.amazonaws.com/CAMELYON17/checksums.md5
